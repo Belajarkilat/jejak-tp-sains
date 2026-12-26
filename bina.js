@@ -405,4 +405,5 @@ senarai.forEach(id => {
   console.log(`✓ ${id}  ${item} item  ·  ${fail}  ${fs.statSync(fail).size} bait  ·  kedudukan ${kedudukan}`);
 });
 
+try{ require("./tools/bina-indeks").bina(); }catch(e){ console.log("amaran: bab-indeks.js tidak dijana: "+e.message); }
 if(gagal) process.exit(1);
