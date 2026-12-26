@@ -1079,8 +1079,16 @@ body.zon-murid{color:var(--tinta)}
 <script src="bank-t1b7.js?v=2026101406"></script>
 <script src="bank-t1b8.js?v=2026101406"></script>
 <script src="bank-t1b9.js?v=2026101406"></script>
-<script>/* Bank KP2027 dimuat hanya pada peranti yang membuka pratonton (?kp2027=1) sehingga KP_UMUM dihidupkan. */
-try{ if(/[?&]kp2027=1/.test(location.search)||(localStorage.getItem("cn-kp2027")==="1"&&!/[?&]kp2027=0/.test(location.search))) for(var kpi=21;kpi<=30;kpi++) document.write('<script src="bank-t1b'+kpi+'.js?v=1"><\/script>'); }catch(e){}</script>
+<script src="bank-t1b21.js?v=1"></script>
+<script src="bank-t1b22.js?v=1"></script>
+<script src="bank-t1b23.js?v=1"></script>
+<script src="bank-t1b24.js?v=1"></script>
+<script src="bank-t1b25.js?v=1"></script>
+<script src="bank-t1b26.js?v=1"></script>
+<script src="bank-t1b27.js?v=1"></script>
+<script src="bank-t1b28.js?v=1"></script>
+<script src="bank-t1b29.js?v=1"></script>
+<script src="bank-t1b30.js?v=1"></script>
 <script src="bank-t2b1.js?v=2026101406"></script>
 <script src="bank-t2b2.js?v=2026101406"></script>
 <script src="bank-t2b3.js?v=2026101406"></script>
@@ -1254,7 +1262,7 @@ Object.keys(JUMLAH_BAB).forEach(function(t){
 /* KP2027 Tingkatan 1 (4 tahap: Tahu, Faham, Buat, Amal). Nombor bab 21 ke atas
    supaya rekod KSSM 2026 (b1-b19) tidak bercampur dan format id kekal sah di
    pangkalan data. Belum dibuka kepada umum: ?kp2027=1 untuk semakan guru. */
-var KP_UMUM=false, KP_BAB=[21,22,23,24,25,26,27,28,29,30];
+var KP_UMUM=true, KP_BAB=[21,22,23,24,25,26,27,28,29,30];
 var KP_BUKA=KP_UMUM;
 try{
   var pkp=new URL(location.href).searchParams.get("kp2027");
@@ -1267,7 +1275,7 @@ function noBab(id){ var m=/b(\d+)$/.exec(id||""); return m?(babKP(id)?+m[1]-20:+
 /* Kumpulan pemilih tingkatan: 0 = Tingkatan 1 KP2027, 1-5 = KSSM. */
 function kumpBab(id){ return babKP(id)?0:tingkatanBab(id); }
 /* Bab pertama bagi satu tingkatan. Tingkatan 1 bermula dengan KP2027 apabila ia dibuka. */
-function babAwal(t){ return "t"+t+"b"+(t===1&&KP_BUKA&&KP_BAB.length?KP_BAB[0]:1); }
+function babAwal(t){ return "t"+t+"b"+(t===1&&KP_BUKA&&KP_BAB.length&&(BHS!=="en"||adaBI("t1b"+KP_BAB[0]))?KP_BAB[0]:1); }
 function labelKump(k){ return k===0?"Tingkatan 1 (2027)":("Tingkatan "+k+(k===1&&KP_BUKA?" (KSSM)":"")); }
 /* Bilangan hentian ikut bank: 6 bagi KSSM, 4 bagi KP2027. Hentian yang bosnya
    tugasan bertulis dinilai guru; 0 jika bab itu tiada hentian sebegitu. */
