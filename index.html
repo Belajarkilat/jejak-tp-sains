@@ -1089,6 +1089,20 @@ body .kel-subjek nav a.aktif{background:#6C35FF!important;color:#fff!important;b
 .panel{scroll-margin-top:78px}
 .panel.authkad{margin-top:16px}
 input.kodkelas::placeholder{opacity:.45}
+.guru-lungsur{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+.guru-lungsur label{display:flex;flex-direction:column;gap:2px;font-size:12.5px;font-weight:700;flex:1 1 140px;min-width:0}
+.guru-lungsur select{min-height:44px;font:inherit;font-size:15px;padding:6px 10px;border-radius:10px;border:2px solid var(--garis,var(--line2));background:var(--kad,var(--surface));color:inherit;width:100%}
+.niat-beli{max-width:440px;margin:16px auto 0;background:var(--jenama-lembut);border:2px solid var(--jenama);border-radius:16px;padding:14px 16px;display:grid;gap:3px}
+.niat-beli strong{font:800 26px "Baloo 2",sans-serif;color:var(--jenama-teks)}
+.niat-beli span{font-size:14px;color:var(--ink2)}
+.helai-kunci{position:fixed;inset:0;z-index:95;background:rgba(27,22,64,.6);display:grid;place-items:end center;padding:16px}
+.helai-kunci .kotak{width:100%;max-width:440px;max-height:88vh;overflow:auto;background:var(--kad,var(--surface));color:var(--tinta,var(--ink));border:2px solid #1B1640;border-radius:22px;padding:20px;display:grid;gap:8px;text-align:center}
+.helai-kunci h2{font-size:22px}.helai-kunci small{color:var(--lembut,var(--ink3));margin-bottom:6px}
+.helai-kunci a.btn{display:grid;place-items:center;text-decoration:none;width:100%;max-width:none}
+#murid .helai-kunci a.btn:not(.ghost){background:#FFC81E;color:#1B1640}
+.helai-kunci .pautan{min-height:44px}
+@media (min-width:700px){.helai-kunci{place-items:center}}
+@media (max-width:600px){.guru-lungsur label{flex-basis:100%}td input[type=text]{field-sizing:content;min-width:120px;max-width:240px}}
 </style>
 </head>
 <body class="zon-murid">
@@ -1097,7 +1111,7 @@ input.kodkelas::placeholder{opacity:.45}
 
 <!-- Sambungan pelayan dan kandungan bab, dimuatkan sebelum aplikasi. -->
 <script src="konfig.js?v=20260927"></script>
-<script src="kel-masuk.js?v=2"></script>
+<script src="kel-masuk.js?v=3"></script>
 <script src="sumber.js?v=20261126"></script>
 <script src="bank-t1b1.js?v=2026101406"></script>
 <script src="bank-t1b2.js?v=2026101406"></script>
@@ -1192,7 +1206,7 @@ input.kodkelas::placeholder{opacity:.45}
 <script src="bank-en-t3b8.js?v=2026101406"></script>
 <script src="bank-en-t3b9.js?v=2026101406"></script>
 <script src="bank-en-t3b10.js?v=2026101406"></script>
-<script src="bi-ui.js?v=2026122601"></script>
+<script src="bi-ui.js?v=2026122602"></script>
 
 <div id="flash" aria-hidden="true"></div>
 
@@ -1307,9 +1321,29 @@ function labelKump(k){ return k===0?"Tingkatan 1 (2027)":("Tingkatan "+k+(k===1&
 function jumH(){ return ARAS.length||6; }
 function hBuka(){ var a=ARAS[ARAS.length-1]; return a&&a.bos&&a.bos.j==="buka"?a.n:0; }
 function hentianAuto(id){ if(!babKP(id)) return 5; var b=window.BANK&&window.BANK[id]; if(b) return b.aras.filter(function(a){ return a.bos.j!=="buka"; }).length; b=window.BAB_INDEKS&&window.BAB_INDEKS[id]; return (b&&b.auto)||3; } /* hentian yang dikira dalam markah ibu bapa */
-/* Akaun keluarga percuma (14 Okt 2026): Bab 1 sahaja. Guru percuma kekal Bab 1-2. */
+/* Akaun keluarga percuma (14 Okt 2026): Bab 1 sahaja. 26 Dis 2026: Bab 1-2, sama dengan guru. */
 function keluargaKini(){ return !!((KM&&KM.keluarga)||(PROFIL&&PROFIL.keluarga)); }
-function bebasBab(id){ var n=noBab(id); return n>0 && n<=(keluargaKini()?1:2); }
+/* Bab berkunci: tunjuk siapa boleh buka dan harganya, bukan sekadar "minta cikgu". */
+function helaiKunci(b){
+  var lama=document.getElementById("helaiKunci"); if(lama) lama.remove();
+  var kelas=!!(KM&&!KM.keluarga&&!S.latihan), kel=keluargaKini(), atas=tingkatanBab(b.id)>3;
+  var h=el("div","helai-kunci"); h.id="helaiKunci";
+  var hK=hargaKini("RM32","RM59"), hG=hargaKini("RM23","RM59");
+  var isi='<div class="kotak" role="dialog" aria-modal="true" aria-labelledby="hkT"><h2 id="hkT">'+esc(b.tajuk)+' masih berkunci</h2><p>Bab 1 dan 2 percuma. Bab ini perlu langganan.</p>';
+  if(kelas) isi+='<p><b>Beritahu cikgu awak.</b> Bila cikgu langgan, semua bab terbuka untuk satu kelas.</p>';
+  else{
+    isi+='<a class="btn penuh" href="https://naikgred.com/anak/papan/?'+(kel?"":"daftar=1&")+'langgan=1">Ibu bapa: '+hK+' setahun</a><small>5 anak, 7 subjek, semua bab</small>';
+    if(!kel) isi+='<a class="btn ghost penuh" href="?cikgu&naik='+(atas?"atas":"rendah")+'">Guru: '+hG+' setahun</a><small>Sains Tingkatan '+(atas?"4–5":"1–3")+', 5 kelas</small>';
+    isi+='<small>Bayaran balik penuh dalam 7 hari.</small>';
+  }
+  h.innerHTML=isi+'<button type="button" class="pautan" data-tutup>Tutup</button></div>';
+  var dulu=document.activeElement;
+  function tutup(){ h.remove(); if(dulu&&dulu.focus) dulu.focus(); }
+  h.onclick=function(e){ if(e.target===h||e.target.hasAttribute("data-tutup")) tutup(); };
+  h.onkeydown=function(e){ if(e.key==="Escape") tutup(); };
+  ($("murid")||document.body).appendChild(h); h.querySelector("[data-tutup]").focus();
+}
+function bebasBab(id){ var n=noBab(id); return n>0 && n<=2; }
 /* Menengah rendah (T1-3) dan menengah atas (T4-5) dijual berasingan,
    RM23/tahun setiap satu. Murid: premium ikut kelas (KM.premiumRendah/
    KM.premiumAtas, daripada lo_kelas_buka). Guru: premium ikut akaun
@@ -1642,10 +1676,11 @@ function jalanCubaan(kelas,no,a){ return "cubaan/"+kelas+"-"+no+"-a"+a; }
 function jalanTp(kelas,no){ return "guru/tp-"+kelas+"-"+no; }
 /* Kelas contoh hanya untuk demo dalam mod cikgu. Ia tidak pernah
    ditulis ke pangkalan data dan murid tidak boleh memasukinya. */
-var KELAS_CONTOH={id:"contoh",nama:"3 Amanah (contoh)",kod:"CONTOH",contoh:true};
+var KELAS_CONTOH={id:"contoh",get nama(){ return ((window.BAB_KINI_T&&window.BAB_KINI_T())||3)+" Amanah (contoh)"; },kod:"CONTOH",contoh:true};
 /* Guru yang belum log masuk boleh membuka kelas contoh. Tidak disimpan,
    jadi muat semula halaman membawa guru kembali ke skrin log masuk. */
 var DEMO_GURU=false;
+window.BAB_KINI_T=function(){ return tingkatanBab(BAB_ID); };
 function kelasGuruKini(){
   if(S.gk==="contoh") return KELAS_CONTOH;
   for(var i=0;i<KELAS_GURU.length;i++) if(KELAS_GURU[i].id===S.gk) return KELAS_GURU[i];
@@ -2757,7 +2792,7 @@ function renderPeta(){
       var t=el("button",kunci?"terkunci":null); t.type="button"; t.title=kunci?"Bab premium — naik taraf untuk buka":b.kod;
       t.setAttribute("aria-pressed",b.id===BAB_ID?"true":"false");
       t.innerHTML=(kunci?'<span class="ik" aria-hidden="true">\u{1F512}</span>':'<span class="ik" style="background:'+dd.warna+'" aria-hidden="true">'+dd.ikon+'</span>')+esc(b.tajuk);
-      if(kunci) t.onclick=function(){ alert("\u{1F512} "+b.tajuk+" ialah bab premium.\n\nMinta cikgu awak naik taraf akaun untuk buka bab ni dan bab premium lain."); };
+      if(kunci) t.onclick=function(){ helaiKunci(b); };
       else t.onclick=function(){ tukarBab(b.id); };
       bp.appendChild(t);
     });
@@ -3003,7 +3038,7 @@ function renderSoalan(){
   var hd=el("div","panel-hd");
   var ikonH=duniaBab().hentian[a.n-1]||a.kadEm;
   hd.appendChild(el("div","grow",
-    '<p class="eyebrow">'+(S.modHarian?"Cabaran harian":("Hentian "+a.n+" daripada 6"))+'</p>'+
+    '<p class="eyebrow">'+(S.modHarian?"Cabaran harian":("Hentian "+a.n+" daripada "+(typeof jumH==="function"?jumH():6)))+'</p>'+
     '<h2 class="tajukbos">'+(bos?'<span aria-hidden="true">\u{1F47E}</span>Soalan bos!':
       (S.modHarian?'<span aria-hidden="true">\u{1F3AF}</span>Campur semua hentian':
       '<span aria-hidden="true">'+ikonH+'</span>'+esc(a.tempat)))+'</h2>'));
@@ -4009,6 +4044,8 @@ function renderCikgu(){ pasangNama();
 var SVG_G='<svg width="18" height="18" viewBox="0 0 48 48" aria-hidden="true"><path fill="#FFC107" d="M43.6 20.1H42V20H24v8h11.3C33.7 32.7 29.2 36 24 36c-6.6 0-12-5.4-12-12s5.4-12 12-12c3.1 0 5.8 1.2 7.9 3.1l5.7-5.7C34 6.1 29.3 4 24 4 13 4 4 13 4 24s9 20 20 20 20-9 20-20c0-1.3-.1-2.6-.4-3.9z"/><path fill="#FF3D00" d="M6.3 14.7l6.6 4.8C14.7 15.1 19 12 24 12c3.1 0 5.8 1.2 7.9 3.1l5.7-5.7C34 6.1 29.3 4 24 4 16.3 4 9.7 8.3 6.3 14.7z"/><path fill="#4CAF50" d="M24 44c5.2 0 9.9-2 13.4-5.2l-6.2-5.2C29.2 35.1 26.7 36 24 36c-5.2 0-9.6-3.3-11.3-7.9l-6.5 5C9.5 39.6 16.2 44 24 44z"/><path fill="#1976D2" d="M43.6 20.1H42V20H24v8h11.3c-.8 2.2-2.2 4.2-4.1 5.6l6.2 5.2C37 39.2 44 34 44 24c0-1.3-.1-2.6-.4-3.9z"/></svg>';
 
 function bukaDemoGuru(){
+  var adaBab=null; try{ adaBab=localStorage.getItem("cn-bab"); }catch(e){}
+  if(!adaBab){ location.href="?demo=cikgu&bab=t1b21"; return; }
   DEMO_GURU=true; S.gk="contoh"; S.tabCikgu="kelas"; S.muridPilih=null;
   renderCikgu(); window.scrollTo({top:0});
 }
@@ -4027,7 +4064,7 @@ function kadNilai(){
   var bd=el("div","panel-bd");
   bd.appendChild(el("p","eyebrow","Pentaksiran bilik darjah · Sains KSSM"));
   bd.appendChild(el("h3",null,"Rekod PBD Sains yang dijana dengan segera"));
-  bd.appendChild(el("p","qnote","Setiap bab jadi satu perjalanan enam hentian, satu hentian satu Tahap Penguasaan. Murid jawab, cikgu dapat rekodnya."));
+  bd.appendChild(el("p","qnote","Setiap bab jadi satu perjalanan beberapa hentian, satu hentian bagi setiap Tahap Penguasaan. Murid jawab, cikgu dapat rekodnya."));
   var ul=el("ul","nilaisenarai");
   ["Cadangan TP setiap murid, cikgu yang tentukan TP akhir",
    "Grid diagnostik: soalan yang paling ramai murid gagal",
@@ -4046,15 +4083,15 @@ function kadNilai(){
 }
 
 function paneLogMasuk(ak){
-  var mod=S.authMod||"masuk";
+  var niatBeli=niatNaikKini(), mod=S.authMod||(niatBeli?"daftar":"masuk");
   var kel=untukKeluarga();
-  if(mod==="masuk"&&!kel) ak.appendChild(kadNilai());
+  if(niatBeli) ak.appendChild(kadNiat(niatBeli)); else if(mod==="masuk"&&!kel) ak.appendChild(kadNilai());
   var tajuk=(kel?{masuk:"Log masuk keluarga",daftar:"Daftar akaun keluarga",lupa:"Lupa kata laluan"}:{masuk:"Log masuk guru",daftar:"Daftar akaun guru",lupa:"Lupa kata laluan"})[mod];
   var p=el("div","panel authkad");
   p.appendChild(el("div","panel-hd",'<div class="grow"><p class="eyebrow">'+(kel?"Anak NaikGred Sains · Untuk ibu bapa":"Jejak TP Sains · Untuk guru")+'</p><h2>'+tajuk+'</h2></div>'));
   var bd=el("div","panel-bd");
   bd.appendChild(el("p","qnote",
-    mod==="daftar" ? (kel?"Percuma untuk bermula. Tambah anak anda, mereka jawab soalan, dan anda nampak bab yang sudah dikuasai dan bab yang masih lemah. Akaun percuma: seorang anak, Bab 1 setiap tingkatan.":"Percuma. Setiap guru ada kelas, senarai nama dan rekod murid sendiri. Guru lain tidak dapat melihatnya.") :
+    mod==="daftar" ? (kel?"Percuma untuk bermula. Tambah anak anda, mereka jawab soalan, dan anda nampak bab yang sudah dikuasai dan bab yang masih lemah. Akaun percuma: seorang anak, Bab 1 dan 2 setiap tingkatan.":"Percuma. Setiap guru ada kelas, senarai nama dan rekod murid sendiri. Guru lain tidak dapat melihatnya.") :
     mod==="lupa"   ? (kel?"Masukkan e-mel akaun anda. Kami akan hantar pautan untuk menetapkan kata laluan baharu.":"Masukkan e-mel akaun cikgu. Kami akan hantar pautan untuk menetapkan kata laluan baharu.") :
                      (kel?"Log masuk untuk melihat kemajuan anak anda.":"Sudah ada akaun? Log masuk untuk membuka kelas cikgu.")));
   var msg=el("p","ralat",""); msg.hidden=true;
@@ -4416,10 +4453,19 @@ function simpanNiatNaik(){
   try{
     var u=new URL(location.href), n=u.searchParams.get("naik");
     if(!u.searchParams.has("naik")) return;
-    if(n==="rendah"||n==="atas") localStorage.setItem("cn-naik",JSON.stringify({p:n,t:Date.now()}));
+    if(n==="rendah"||n==="atas"||n==="keluarga") localStorage.setItem("cn-naik",JSON.stringify({p:n,t:Date.now()}));
     u.searchParams.delete("naik");
     history.replaceState(null,"",u.pathname+u.search+u.hash);
   }catch(e){}
+}
+/* Pakej yang dipilih sebelum log masuk: dipaparkan di atas borang supaya pembeli tahu apa yang dibeli. */
+function niatNaikKini(){ try{ var n=JSON.parse(localStorage.getItem("cn-naik")||"null"); return n&&Date.now()-n.t<=3600000?n:null; }catch(e){ return null; } }
+function hargaKini(awal,biasa){ return Date.now()<Date.parse("2027-01-01T00:00:00+08:00")?awal:biasa; }
+function kadNiat(n){
+  var kel=n.p==="keluarga", d=el("div","niat-beli");
+  d.innerHTML='<b>'+(kel?"Anak NaikGred Keluarga":"Premium Sains "+(n.p==="rendah"?"Tingkatan 1–3":"Tingkatan 4–5"))+'</b><strong>'+(kel?hargaKini("RM32","RM59"):hargaKini("RM23","RM59"))+' setahun</strong>'+
+    '<span>Daftar atau log masuk, kemudian terus ke halaman bayaran. Bayaran balik penuh dalam 7 hari. Tiada caj automatik.</span>';
+  return d;
 }
 function teruskanNiatNaik(){
   var niat=null;
@@ -4427,7 +4473,7 @@ function teruskanNiatNaik(){
   if(!niat) return;
   try{ localStorage.removeItem("cn-naik"); }catch(e){}
   if(Date.now()-niat.t>3600000||SEMAK_BIL) return;
-  if(niat.p==="rendah"?PROFIL.premiumRendah:PROFIL.premiumAtas) return;
+  if(niat.p==="keluarga"?(PROFIL.premiumRendah||PROFIL.premiumAtas):niat.p==="rendah"?PROFIL.premiumRendah:PROFIL.premiumAtas) return;
   if(!bayarOnline()) return bukaWaNaikTaraf(niat.p==="rendah"?"Menengah Rendah":"Menengah Atas");
   naikTarafOnline(niat.p,document.createElement("button"));
 }
@@ -4720,8 +4766,8 @@ function kadLangganKeluarga(){
   var awal=Date.now()<new Date("2027-01-01T00:00:00+08:00").getTime();
   bd.appendChild(el("h3",null,"Buka semua bab"));
   bd.appendChild(el("p","note",awal?
-    "Akaun percuma: seorang anak, Bab 1 setiap tingkatan. Harga <i>Early Bird</i> RM32 setahun sehingga 31 Dis 2026, untuk sehingga 5 anak dan semua bab Tingkatan 1 hingga 5. Keluarga yang melanggan sebelum 31 Dis 2026 kekal RM32 setiap tahun selagi langganan tidak terputus. Mulai 1 Januari 2027, harga biasa RM59 setahun.":
-    "Akaun percuma: seorang anak, Bab 1 setiap tingkatan. RM59 setahun untuk sehingga 5 anak, semua bab Tingkatan 1 hingga 5."));
+    "Akaun percuma: seorang anak, Bab 1 dan 2 setiap tingkatan. Harga <i>Early Bird</i> RM32 setahun sehingga 31 Dis 2026, untuk sehingga 5 anak dan semua bab Tingkatan 1 hingga 5. Keluarga yang melanggan sebelum 31 Dis 2026 kekal RM32 setiap tahun selagi langganan tidak terputus. Mulai 1 Januari 2027, harga biasa RM59 setahun.":
+    "Akaun percuma: seorang anak, Bab 1 dan 2 setiap tingkatan. RM59 setahun untuk sehingga 5 anak, semua bab Tingkatan 1 hingga 5."));
   var a=el("div","actions");
   var b=el("button","btn"); b.type="button"; b.textContent=awal?"Langgan RM32 setahun":"Langgan RM59 setahun";
   b.onclick=function(){ if(!bayarOnline()){ alert("Bayaran dalam talian belum dibuka."); return; } naikTarafOnline("keluarga",b); };
@@ -4751,6 +4797,7 @@ function paneKeluarga(ak){
   var bo=el("button","btn ghost sm"); bo.textContent="Log keluar"; bo.onclick=logKeluar;
   var bb=el("div","butang"); bb.appendChild(bp); bb.appendChild(bo); hd.appendChild(bb);
   ak.appendChild(hd);
+  teruskanNiatNaik();
   ak.appendChild(pilihSubjekKeluarga());
   if(BAYAR_MESEJ) ak.appendChild(kadLangganKeluarga());
   if(RALAT_GURU){ ak.appendChild(el("p","ralat",esc(RALAT_GURU))); return; }
@@ -4979,42 +5026,40 @@ function pilihBabGuru(p){
   var semuaBab=senaraiBab(), tingKini=kumpBab(BAB_ID), premium=premiumAktif(tingKini);
   if(semuaBab.length<2) return;
   var tingAda=[0,1,2,3,4,5].filter(function(t){ return semuaBab.some(function(b){ return kumpBab(b.id)===t; }); });
+  var w=el("div","guru-lungsur");
+  function medanLungsur(teks,id){
+    var l=el("label"); l.htmlFor=id; l.appendChild(document.createTextNode(teks));
+    var sel=el("select"); sel.id=id; l.appendChild(sel); w.appendChild(l); return sel;
+  }
   if(tingAda.length>1){
-    var tr=el("div","actions tingguru");
-    tingAda.forEach(function(t){
-      var b=el("button","kbtn"); b.type="button"; b.textContent=labelKump(t);
-      b.setAttribute("aria-pressed",t===tingKini?"true":"false");
-      if(t===tingKini){ b.style.borderColor="var(--vena)"; b.style.fontWeight="700"; }
-      b.onclick=function(){
-        var pertama=semuaBab.filter(function(x){ return kumpBab(x.id)===t; })[0];
-        if(pertama) tukarBabGuru(pertama.id);
-      };
-      tr.appendChild(b);
-    });
-    p.appendChild(tr);
+    var st=medanLungsur("Tingkatan","guru-ting");
+    tingAda.forEach(function(t){ var o=el("option",null,labelKump(t)); o.value=String(t); st.appendChild(o); });
+    st.value=String(tingKini);
+    st.onchange=function(){
+      var pertama=semuaBab.filter(function(x){ return kumpBab(x.id)===+st.value; })[0];
+      if(pertama) tukarBabGuru(pertama.id); else st.value=String(tingKini);
+    };
   }
   var babs=semuaBab.filter(function(b){ return kumpBab(b.id)===tingKini; });
   var ada_terkunci=false;
-  var row=el("div","actions");
+  var sb=medanLungsur("Bab","guru-bab");
   babs.forEach(function(b){
     var kunci=!bebasBab(b.id)&&!premium;
     if(kunci) ada_terkunci=true;
-    var t=el("button","kbtn"+(kunci?" terkunci":"")); t.type="button";
-    t.innerHTML=(kunci?"\u{1F512} ":"\u{1F4D8} ")+esc(b.kod);
-    t.setAttribute("aria-pressed",b.id===BAB_ID?"true":"false");
-    if(kunci){
-      t.title="Bab premium — naik taraf untuk buka";
-      t.onclick=function(){ bukaWaNaikTaraf(tingkatanBab(b.id)<=3?"Menengah Rendah":"Menengah Atas"); };
-    }
-    else{
-      if(b.id===BAB_ID){ t.style.borderColor="var(--vena)"; t.style.background="var(--surface)"; t.style.fontWeight="700"; }
-      t.onclick=function(){ tukarBabGuru(b.id); };
-    }
-    row.appendChild(t);
+    var o=el("option"); o.value=b.id;
+    o.textContent=(kunci?"\u{1F512} ":"")+b.kod;
+    sb.appendChild(o);
   });
-  p.appendChild(row);
-  if(ada_terkunci&&!premium&&untukKeluarga()) row.parentNode.appendChild(el("span","note akan-datang-guru","\u{1F512} Akaun percuma membuka Bab 1 sahaja. Langgan Anak NaikGred untuk membuka semua bab."));
-  else if(ada_terkunci&&!premium) row.parentNode.appendChild(el("span","note akan-datang-guru",
+  sb.value=BAB_ID;
+  sb.onchange=function(){
+    var b=semuaBab.filter(function(x){ return x.id===sb.value; })[0];
+    if(!b) return;
+    if(!bebasBab(b.id)&&!premium){ sb.value=BAB_ID; bukaWaNaikTaraf(tingkatanBab(b.id)<=3?"Menengah Rendah":"Menengah Atas"); return; }
+    tukarBabGuru(b.id);
+  };
+  p.appendChild(w);
+  if(ada_terkunci&&!premium&&untukKeluarga()) p.appendChild(el("span","note akan-datang-guru","\u{1F512} Akaun percuma membuka Bab 1 dan 2. Langgan Anak NaikGred untuk membuka semua bab."));
+  else if(ada_terkunci&&!premium) p.appendChild(el("span","note akan-datang-guru",
     "\u{1F512} Bab premium dikunci. Naik taraf pada harga Early Bird RM23/tahun (hingga 31 Dis) untuk buka semua bab "+(tingKini<=3?"Menengah Rendah (T1-3)":"Menengah Atas (T4-5)")+"."));
 }
 

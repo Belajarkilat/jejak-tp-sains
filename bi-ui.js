@@ -20,6 +20,9 @@
 
   var EXACT={
     "Guru":"Teacher","Letak":"Add","Cikgu":"Teacher","Mula":"Start","Peta":"Map","Pergi":"Go","Ulang":"Repeat","Cuba lagi":"Try again",
+    "Bab 1 dan 2 percuma. Bab ini perlu langganan.":"Chapters 1 and 2 are free. This chapter needs a subscription.",
+    "5 anak, 7 subjek, semua bab":"5 children, 7 subjects, every chapter","Bayaran balik penuh dalam 7 hari.":"Full refund within 7 days.",
+    "Beritahu cikgu awak.":"Tell your teacher.","Bila cikgu langgan, semua bab terbuka untuk satu kelas.":"When your teacher subscribes, every chapter opens for the whole class.","Tutup":"Close",
     "Teruskan":"Continue","Padam":"Delete","Murid":"Student","Nafas":"Breath","Kombo":"Combo","Skor":"Score",
     "Buat lagi":"Do it again","Nanti":"Later","Bukan saya":"Not me","Tukar nama":"Change name","Tukar kelas":"Change class",
     "Masuk kelas":"Join class","Cari nama":"Find name","Belum dibuka":"Not unlocked yet",
@@ -57,7 +60,11 @@
     [/^(\d+) hari$/, "$1 days"],
     [/^(\d+) daripada ([46]) hentian dilepasi$/, "$1 of $2 stops cleared"],
     [/^(\d+) daripada 3 bintang$/, "$1 of 3 stars"],
-    [/^Hentian (\d+) daripada 6$/, "Stop $1 of 6"],
+    [/^Hentian (\d+) daripada (\d)$/, "Stop $1 of $2"],
+    [/^(.+) masih berkunci$/, "$1 is still locked"],
+    [/^Ibu bapa: (RM\d+) setahun$/, "Parent: $1 a year"],
+    [/^Guru: (RM\d+) setahun$/, "Teacher: $1 a year"],
+    [/^Sains Tingkatan (\S+), 5 kelas$/, "Science Form $1, 5 classes"],
     [/^Hentian (\d+)$/, "Stop $1"],
     [/^Hentian (\d+), (.*?), sudah dilepasi$/, "Stop $1, $2, cleared"],
     [/^Hentian (\d+), (.*?), menunggu cikgu$/, "Stop $1, $2, waiting for the teacher"],
