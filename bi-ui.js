@@ -19,10 +19,10 @@
   if(!EN) return;
 
   var EXACT={
-    "Main":"Play","Letak":"Add","Cikgu":"Teacher","Mula":"Start","Peta":"Map","Pergi":"Go","Ulang":"Repeat","Cuba lagi":"Try again",
+    "Guru":"Teacher","Letak":"Add","Cikgu":"Teacher","Mula":"Start","Peta":"Map","Pergi":"Go","Ulang":"Repeat","Cuba lagi":"Try again",
     "Teruskan":"Continue","Padam":"Delete","Murid":"Student","Nafas":"Breath","Kombo":"Combo","Skor":"Score",
-    "Main lagi":"Play again","Nanti":"Later","Bukan saya":"Not me","Tukar nama":"Change name","Tukar kelas":"Change class",
-    "Masuk kelas":"Join class","Cari nama":"Find name","Mula main":"Start playing","Belum dibuka":"Not unlocked yet",
+    "Buat lagi":"Do it again","Nanti":"Later","Bukan saya":"Not me","Tukar nama":"Change name","Tukar kelas":"Change class",
+    "Masuk kelas":"Join class","Cari nama":"Find name","Belum dibuka":"Not unlocked yet",
     "Koleksi kad":"Card collection","\u{1F0CF} Koleksi kad":"\u{1F0CF} Card collection","Balik ke peta":"Back to map",
     "Semak jawapan":"Check answer","Lihat keputusan":"See results","Hantar kepada cikgu":"Send to teacher",
     "Cuba hentian ini semula":"Try this stop again","Minggu ini":"This week","Sepanjang bab":"Whole chapter",
@@ -34,11 +34,11 @@
     "Habis nafas":"Out of breath","Apa yang awak pelajari":"What you learned","Kuasa dikutip":"Power-ups collected",
     "Cabaran harian selesai":"Daily challenge complete","Luar talian":"Offline","Tersimpan":"Saved","Tanpa pelayan":"No server",
     "Kod kelas":"Class code","Siapa awak?":"Who are you?","Main tanpa rekod":"Play without a record",
-    "Main dahulu tanpa rekod":"Play first without a record","Ada kod kelas?":"Have a class code?","Masuk dengan nama":"Enter with a name",
+    "Mula tanpa rekod":"Start without a record","Ada kod kelas?":"Have a class code?","Masuk dengan nama":"Enter with a name",
     "Jom mula jejak Sains!":"Let's start tracking Science!","Nama awak":"Your name","Sekolah":"School","(tak wajib)":"(optional)",
     "Contoh: Aina":"Example: Aina","Contoh: SMK Convent Bukit Nanas":"Example: SMK Convent Bukit Nanas",
     "Cari nama awak...":"Search your name...","Kongsi":"Share","Tambah ke skrin utama":"Add to Home screen",
-    "Pilih tingkatan":"Choose form","Pilih bab":"Choose chapter","Main!":"Play!","Hentian":"Stop",
+    "Pilih tingkatan":"Choose form","Pilih bab":"Choose chapter","Mula!":"Start!","Hentian":"Stop",
     "Cikgu sedang menilai":"Teacher is reviewing","Tugas":"Task","Hidup atau matikan bunyi dan getaran":"Turn sound and vibration on or off",
     "Bunyi dan getaran":"Sound and vibration","Tema":"Theme","Tukar tema":"Change theme","Tukar mod":"Switch mode",
     "Sains Menengah Rendah":"Lower Secondary Science","Paras nafas dan skor":"Breath level and score",
@@ -107,7 +107,7 @@
       "Write at least $1 characters before you can send. So far $2."],
     [/^Awak dah lepas hentian (\d+), tapi TP dikira ikut urutan\. Lepas hentian (\d+) dulu supaya TP awak naik\.$/,
       "You have cleared stop $1, but TP is counted in order. Clear stop $2 first so your TP goes up."],
-    [/^(\d+) jawapan belum sampai kepada cikgu\. Ia disimpan pada telefon ini dan akan dihantar sendiri apabila talian pulih\. Teruskan bermain\.$/,
+    [/^(\d+) jawapan belum sampai kepada cikgu\. Ia disimpan pada telefon ini dan akan dihantar sendiri apabila talian pulih\. Teruskan\.$/,
       "$1 answer(s) have not reached your teacher yet. They are saved on this phone and will be sent automatically when the connection returns. Keep playing."],
     [/^Letak (.*) di skrin telefon$/, "Add $1 to your phone screen"]
   ];
@@ -115,7 +115,7 @@
   var FRASA=[
     ["Tulis nama awak dulu, sekurang-kurangnya 2 huruf.","Write your name first, at least 2 letters."],
     ["Tulis nama awak dulu. Nama ni disimpan dalam telefon ni je.","Write your name first. It is saved on this phone only."],
-    ["Main bebas: kemajuan disimpan dalam telefon ni je","Free play: progress is saved on this phone only"],
+    ["Kemajuan disimpan dalam telefon ni je","Progress is saved on this phone only"],
     ["Mod latihan: markah tidak dihantar kepada cikgu","Practice mode: marks are not sent to the teacher"],
     ["Masukkan kod kelas yang cikgu beri.","Enter the class code your teacher gave you."],
     ["Kod kelas ada 6 huruf atau nombor.","A class code has 6 letters or numbers."],
