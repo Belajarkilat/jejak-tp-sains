@@ -36,8 +36,7 @@ window.BANK_EN["t3b1"] =
   "tiada": "{n} has not yet shown enough evidence of mastery for the chapter Stimulus and Response. Suggestion: repeat the first stop activities with guidance from a peer."
  },
  "lampiran": {
-  "neuron": "<figure class=\"figure\"><svg viewBox=\"0 0 260 210\" role=\"img\" aria-label=\"Vertical flow diagram: dendrite, cell body, axon, and the last part marked with a question mark\"><rect x=\"6\" y=\"4\" width=\"248\" height=\"34\" rx=\"8\" fill=\"var(--surface2)\" stroke=\"var(--line2)\" stroke-width=\"1.5\"></rect><text x=\"130\" y=\"25.3\" font-family=\"DM Mono,monospace\" font-size=\"12\" fill=\"var(--ink2)\" text-anchor=\"middle\">Dendrite</text><line x1=\"130\" y1=\"41\" x2=\"130\" y2=\"56\" stroke=\"var(--vena)\" stroke-width=\"2\"></line><path d=\"M130 56 L125.2 46 L134.8 46 z\" fill=\"var(--vena)\"></path><rect x=\"6\" y=\"60\" width=\"248\" height=\"34\" rx=\"8\" fill=\"var(--surface2)\" stroke=\"var(--line2)\" stroke-width=\"1.5\"></rect><text x=\"130\" y=\"81.3\" font-family=\"DM Mono,monospace\" font-size=\"12\" fill=\"var(--ink2)\" text-anchor=\"middle\">Cell body</text><line x1=\"130\" y1=\"97\" x2=\"130\" y2=\"112\" stroke=\"var(--vena)\" stroke-width=\"2\"></line><path d=\"M130 112 L125.2 102 L134.8 102 z\" fill=\"var(--vena)\"></path><rect x=\"6\" y=\"116\" width=\"248\" height=\"34\" rx=\"8\" fill=\"var(--surface2)\" stroke=\"var(--line2)\" stroke-width=\"1.5\"></rect><text x=\"130\" y=\"137.3\" font-family=\"DM Mono,monospace\" font-size=\"12\" fill=\"var(--ink2)\" text-anchor=\"middle\">Axon</text><line x1=\"130\" y1=\"153\" x2=\"130\" y2=\"168\" stroke=\"var(--vena)\" stroke-width=\"2\"></line><path d=\"M130 168 L125.2 158 L134.8 158 z\" fill=\"var(--vena)\"></path><rect x=\"6\" y=\"172\" width=\"248\" height=\"34\" rx=\"8\" fill=\"var(--surface2)\" stroke=\"var(--line2)\" stroke-width=\"1.5\"></rect><text x=\"130\" y=\"193.3\" font-family=\"DM Mono,monospace\" font-size=\"12\" fill=\"var(--ink2)\" text-anchor=\"middle\">?</text></svg><figcaption>Figure 1 · The direction of an impulse in one neuron.</figcaption></figure>",
-  "refleks": "<figure class=\"figure\"><svg viewBox=\"0 0 260 266\" role=\"img\" aria-label=\"Vertical flow diagram of the path of the impulse from the skin receptor to the arm muscle through the spinal cord, without passing through the brain\"><rect x=\"6\" y=\"4\" width=\"248\" height=\"34\" rx=\"8\" fill=\"var(--surface2)\" stroke=\"var(--line2)\" stroke-width=\"1.5\"></rect><text x=\"130\" y=\"25.3\" font-family=\"DM Mono,monospace\" font-size=\"12\" fill=\"var(--ink2)\" text-anchor=\"middle\">Skin receptor</text><line x1=\"130\" y1=\"41\" x2=\"130\" y2=\"56\" stroke=\"var(--vena)\" stroke-width=\"2\"></line><path d=\"M130 56 L125.2 46 L134.8 46 z\" fill=\"var(--vena)\"></path><rect x=\"6\" y=\"60\" width=\"248\" height=\"34\" rx=\"8\" fill=\"var(--surface2)\" stroke=\"var(--line2)\" stroke-width=\"1.5\"></rect><text x=\"130\" y=\"81.3\" font-family=\"DM Mono,monospace\" font-size=\"12\" fill=\"var(--ink2)\" text-anchor=\"middle\">Sensory neuron</text><line x1=\"130\" y1=\"97\" x2=\"130\" y2=\"112\" stroke=\"var(--vena)\" stroke-width=\"2\"></line><path d=\"M130 112 L125.2 102 L134.8 102 z\" fill=\"var(--vena)\"></path><rect x=\"6\" y=\"116\" width=\"248\" height=\"34\" rx=\"8\" fill=\"var(--surface2)\" stroke=\"var(--line2)\" stroke-width=\"1.5\"></rect><text x=\"130\" y=\"137.3\" font-family=\"DM Mono,monospace\" font-size=\"12\" fill=\"var(--ink2)\" text-anchor=\"middle\">Spinal cord</text><line x1=\"130\" y1=\"153\" x2=\"130\" y2=\"168\" stroke=\"var(--vena)\" stroke-width=\"2\"></line><path d=\"M130 168 L125.2 158 L134.8 158 z\" fill=\"var(--vena)\"></path><rect x=\"6\" y=\"172\" width=\"248\" height=\"34\" rx=\"8\" fill=\"var(--surface2)\" stroke=\"var(--line2)\" stroke-width=\"1.5\"></rect><text x=\"130\" y=\"193.3\" font-family=\"DM Mono,monospace\" font-size=\"12\" fill=\"var(--ink2)\" text-anchor=\"middle\">Motor neuron</text><line x1=\"130\" y1=\"209\" x2=\"130\" y2=\"224\" stroke=\"var(--vena)\" stroke-width=\"2\"></line><path d=\"M130 224 L125.2 214 L134.8 214 z\" fill=\"var(--vena)\"></path><rect x=\"6\" y=\"228\" width=\"248\" height=\"34\" rx=\"8\" fill=\"var(--surface2)\" stroke=\"var(--line2)\" stroke-width=\"1.5\"></rect><text x=\"130\" y=\"249.3\" font-family=\"DM Mono,monospace\" font-size=\"12\" fill=\"var(--ink2)\" text-anchor=\"middle\">Arm muscle</text></svg><figcaption>Figure 1 · The path of the impulse when a hand touches a hot object.</figcaption></figure>",
+  "refleks": "<figure class=\"figure\"><svg viewBox=\"0 0 260 266\" role=\"img\" aria-label=\"Vertical flow diagram of the path of the impulse from the skin receptor to the arm muscle through the spinal cord, without passing through the brain\"><rect x=\"6\" y=\"4\" width=\"248\" height=\"34\" rx=\"8\" fill=\"var(--surface2)\" stroke=\"var(--line2)\" stroke-width=\"1.5\"></rect><text x=\"130\" y=\"25.3\" font-family=\"DM Mono,monospace\" font-size=\"12\" fill=\"var(--ink2)\" text-anchor=\"middle\">Skin receptor</text><line x1=\"130\" y1=\"41\" x2=\"130\" y2=\"56\" stroke=\"var(--vena)\" stroke-width=\"2\"></line><path d=\"M130 56 L125.2 46 L134.8 46 z\" fill=\"var(--vena)\"></path><rect x=\"6\" y=\"60\" width=\"248\" height=\"34\" rx=\"8\" fill=\"var(--surface2)\" stroke=\"var(--line2)\" stroke-width=\"1.5\"></rect><text x=\"130\" y=\"81.3\" font-family=\"DM Mono,monospace\" font-size=\"12\" fill=\"var(--ink2)\" text-anchor=\"middle\">Sensory nerve</text><line x1=\"130\" y1=\"97\" x2=\"130\" y2=\"112\" stroke=\"var(--vena)\" stroke-width=\"2\"></line><path d=\"M130 112 L125.2 102 L134.8 102 z\" fill=\"var(--vena)\"></path><rect x=\"6\" y=\"116\" width=\"248\" height=\"34\" rx=\"8\" fill=\"var(--surface2)\" stroke=\"var(--line2)\" stroke-width=\"1.5\"></rect><text x=\"130\" y=\"137.3\" font-family=\"DM Mono,monospace\" font-size=\"12\" fill=\"var(--ink2)\" text-anchor=\"middle\">Spinal cord</text><line x1=\"130\" y1=\"153\" x2=\"130\" y2=\"168\" stroke=\"var(--vena)\" stroke-width=\"2\"></line><path d=\"M130 168 L125.2 158 L134.8 158 z\" fill=\"var(--vena)\"></path><rect x=\"6\" y=\"172\" width=\"248\" height=\"34\" rx=\"8\" fill=\"var(--surface2)\" stroke=\"var(--line2)\" stroke-width=\"1.5\"></rect><text x=\"130\" y=\"193.3\" font-family=\"DM Mono,monospace\" font-size=\"12\" fill=\"var(--ink2)\" text-anchor=\"middle\">Motor nerve</text><line x1=\"130\" y1=\"209\" x2=\"130\" y2=\"224\" stroke=\"var(--vena)\" stroke-width=\"2\"></line><path d=\"M130 224 L125.2 214 L134.8 214 z\" fill=\"var(--vena)\"></path><rect x=\"6\" y=\"228\" width=\"248\" height=\"34\" rx=\"8\" fill=\"var(--surface2)\" stroke=\"var(--line2)\" stroke-width=\"1.5\"></rect><text x=\"130\" y=\"249.3\" font-family=\"DM Mono,monospace\" font-size=\"12\" fill=\"var(--ink2)\" text-anchor=\"middle\">Arm muscle</text></svg><figcaption>Figure 1 · The path of the impulse when a hand touches a hot object.</figcaption></figure>",
   "pembaris": "<div class=\"scrollx\"><table class=\"datatable\"><thead><tr><th>Student</th><th class=\"n\">Trial 1 (cm)</th><th class=\"n\">Trial 2 (cm)</th><th class=\"n\">Trial 3 (cm)</th><th class=\"n\">Average (cm)</th><th>Note</th></tr></thead><tbody><tr><td>Aiman</td><td class=\"n\">19</td><td class=\"n\">17</td><td class=\"n\">18</td><td class=\"n\">18.0</td><td>Slept 8 hours</td></tr><tr><td>Bella</td><td class=\"n\">13</td><td class=\"n\">12</td><td class=\"n\">11</td><td class=\"n\">12.0</td><td>Slept 8 hours</td></tr><tr><td>Chandran</td><td class=\"n\">25</td><td class=\"n\">27</td><td class=\"n\">26</td><td class=\"n\">26.0</td><td>Slept 4 hours</td></tr><tr><td>Damia</td><td class=\"n\">12</td><td class=\"n\">20</td><td class=\"n\">13</td><td class=\"n\">15.0</td><td>Slept 8 hours, noise during trial 2</td></tr></tbody></table></div><p class=\"qnote\">Ruler drop test. The distance the ruler falls before being caught is measured. A shorter distance means a faster response.</p>",
   "deria": "<div class=\"scrollx\"><table class=\"datatable\"><thead><tr><th>Person</th><th>Complaint</th><th class=\"n\">Vision test</th><th class=\"n\">Hearing test</th></tr></thead><tbody><tr><td>Madam Salmah, 62</td><td>Has to hold a newspaper far away to read</td><td class=\"n\">Lens +2.00 D</td><td class=\"n\">Normal</td></tr><tr><td>Rajesh, 15</td><td>The whiteboard is blurred from the back row</td><td class=\"n\">Lens &minus;1.50 D</td><td class=\"n\">Normal</td></tr><tr><td>Mei Yin, 17</td><td>Cannot hear high-pitched sounds</td><td class=\"n\">Normal</td><td class=\"n\">45 dB loss</td></tr></tbody></table></div><p class=\"qnote\">A lens with a positive value is a convex lens. A lens with a negative value is a concave lens. A hearing loss of more than 40 dB is considered moderate.</p>"
  },
@@ -46,11 +45,11 @@ window.BANK_EN["t3b1"] =
    "n": 1,
    "tempat": "Receptor",
    "sk": "1.1 / 1.2 The nervous system and sense organs",
-   "lampiran": "neuron",
+   "lampiran": null,
    "kadNama": "Rod Cell",
    "kadEm": "👁",
    "kadFakta": "The human retina contains about 120 million rod cells, and they work even in very dim light.",
-   "bosKadNama": "Neuron",
+   "bosKadNama": "Impulse",
    "bosKadEm": "🩻",
    "bosKadFakta": "Nerve impulses travel at up to 120 metres per second, which is faster than a car on a highway.",
    "soalan": [
@@ -95,9 +94,9 @@ window.BANK_EN["t3b1"] =
      "t": "Arrange the path of the impulse in a voluntary action in the correct order.",
      "p": [
       "Receptor",
-      "Sensory neuron",
+      "Sensory nerve",
       "Brain",
-      "Motor neuron",
+      "Motor nerve",
       "Effector"
      ],
      "b": [
@@ -114,7 +113,7 @@ window.BANK_EN["t3b1"] =
      "t": "Muscles and glands that respond to nerve instructions are called:",
      "p": [
       "Receptors",
-      "Relay neurons",
+      "Spinal cords",
       "Stimuli",
       "Effectors"
      ],
@@ -123,15 +122,15 @@ window.BANK_EN["t3b1"] =
     },
     {
      "j": "pilih",
-     "t": "Based on Figure 1, the part of the neuron marked ? passes the impulse to the next neuron. That part is the:",
+     "t": "The part protected by the vertebral column that carries impulses between the brain and the body is the:",
      "p": [
-      "Axon terminal",
-      "Myelin sheath wrapped around the axon",
-      "Nucleus inside the neuron's cell body",
-      "Finely branched dendrites"
+      "Spinal cord",
+      "Optic nerve",
+      "Cochlea",
+      "Retina"
      ],
      "b": 0,
-     "u": "The impulse travels in one direction only: the dendrites receive, the axon carries, the axon terminal passes it on."
+     "u": "The spinal cord and the brain form the central nervous system."
     },
     {
      "j": "pilih",
@@ -198,7 +197,7 @@ window.BANK_EN["t3b1"] =
      "p": [
       "The impulse travels through blood vessels that are faster than nerves",
       "The muscle contracts first, and only then is the impulse sent to the brain",
-      "The receptor sends the impulse straight to the effector with no neuron at all",
+      "The receptor sends the impulse straight to the effector without passing through any nerve",
       "The impulse is processed in the spinal cord without having to reach the brain"
      ],
      "b": 3,
@@ -319,7 +318,7 @@ window.BANK_EN["t3b1"] =
    "kadFakta": "A normal human reaction time is about 0.25 seconds, and it gets longer when tired or sleepy.",
    "bosKadNama": "Reflex Arc",
    "bosKadEm": "🔄",
-   "bosKadFakta": "In a reflex arc, a relay neuron in the spinal cord connects the sensory neuron straight to the motor neuron.",
+   "bosKadFakta": "In a reflex arc, the impulse from the sensory nerve is processed in the spinal cord and sent straight to the motor nerve.",
    "soalan": [
     {
      "j": "pilih",
@@ -419,9 +418,9 @@ window.BANK_EN["t3b1"] =
     "t": "Arrange the reflex action of pulling a hand away from a hot object in the correct order.",
     "p": [
      "A heat receptor in the skin detects the heat",
-     "A sensory neuron carries the impulse to the spinal cord",
-     "A relay neuron in the spinal cord connects the impulse",
-     "A motor neuron carries the impulse to the arm muscle",
+     "A sensory nerve carries the impulse to the spinal cord",
+     "The spinal cord receives the impulse and sends out an instruction",
+     "A motor nerve carries the impulse to the arm muscle",
      "The arm muscle contracts and the hand is pulled away"
     ],
     "b": [
@@ -523,9 +522,9 @@ window.BANK_EN["t3b1"] =
      "j": "pilih",
      "t": "A patient cannot feel touch on his foot, but his foot muscles still contract when stimulated directly. Which part is damaged?",
      "p": [
-      "The motor neuron carrying impulses from the spinal cord to the muscle",
+      "The motor nerve carrying impulses from the spinal cord to the muscle",
       "The foot muscle that should contract when it receives an impulse",
-      "The sensory neuron carrying impulses from the skin to the spinal cord",
+      "The sensory nerve carrying impulses from the skin to the spinal cord",
       "The light receptors in the retina that process touch information"
      ],
      "b": 2,

@@ -19,16 +19,9 @@ const SPI = [
 
 /* Rajah ditulis sebagai spesifikasi, bukan SVG. bina.js menjananya. */
 
-const R_NEURON = {
-  jenis:"aliran", mod:"turun",
-  nod:["Dendrit","Badan sel","Akson","?"],
-  kapsyen:"Rajah 1 · Arah perjalanan impuls dalam satu neuron.",
-  alt:"Rajah aliran menegak: dendrit, badan sel, akson, dan bahagian terakhir bertanda soal"
-};
-
 const R_REFLEKS = {
   jenis:"aliran", mod:"turun",
-  nod:["Reseptor kulit","Neuron deria","Saraf tunjang","Neuron motor","Otot lengan"],
+  nod:["Reseptor kulit","Saraf deria","Saraf tunjang","Saraf motor","Otot lengan"],
   kapsyen:"Rajah 1 · Laluan impuls apabila tangan menyentuh objek panas.",
   alt:"Rajah aliran menegak laluan impuls dari reseptor kulit ke otot lengan melalui saraf tunjang, tanpa melalui otak"
 };
@@ -55,16 +48,16 @@ const T_DERIA =
 
 const ARAS = [
 
-{n:1, tempat:"Reseptor", sk:"1.1 / 1.2 Sistem saraf dan organ deria", lampiran:"neuron",
+{n:1, tempat:"Reseptor", sk:"1.1 / 1.2 Sistem saraf dan organ deria", lampiran:null,
  kadNama:"Sel Rod", kadEm:"\u{1F441}", kadFakta:"Retina manusia mengandungi kira-kira 120 juta sel rod, dan ia berfungsi walaupun dalam cahaya yang hampir gelap.",
- bosKadNama:"Neuron", bosKadEm:"\u{1FA7B}", bosKadFakta:"Impuls saraf bergerak sehingga 120 meter sesaat, iaitu lebih laju daripada kereta di lebuh raya.",
+ bosKadNama:"Impuls", bosKadEm:"\u{1FA7B}", bosKadFakta:"Impuls saraf bergerak sehingga 120 meter sesaat, iaitu lebih laju daripada kereta di lebuh raya.",
  soalan:[
  {j:"pilih",t:"Sistem saraf manusia terdiri daripada:",p:["Otak, saraf tunjang dan saraf periferi","Otak, jantung dan saraf tunjang sahaja","Saraf tunjang, otot rangka dan kelenjar","Otak, organ deria dan saraf motor"],b:0,u:"Otak dan saraf tunjang membentuk sistem saraf pusat, selebihnya saraf periferi."},
  {j:"pilih",t:"Sel penerima cahaya dalam retina yang berfungsi dalam cahaya malap ialah:",p:["Sel rod","Sel kon","Tunas rasa","Sel deria bau"],b:0,u:"Sel rod peka pada cahaya malap tetapi tidak mengesan warna."},
  {j:"pilih",t:"Bahagian mata yang mengawal jumlah cahaya yang masuk ialah:",p:["Iris","Retina","Kornea","Saraf optik"],b:0,u:"Iris mengubah saiz pupil mengikut keamatan cahaya."},
- {j:"susun",t:"Susun laluan impuls dalam tindakan terkawal mengikut urutan yang betul.",p:["Reseptor","Neuron deria","Otak","Neuron motor","Efektor"],b:[0,1,2,3,4],u:"Dalam tindakan terkawal, otak yang membuat keputusan sebelum arahan dihantar ke efektor."},
- {j:"pilih",t:"Otot dan kelenjar yang bertindak balas terhadap arahan saraf dipanggil:",p:["Efektor","Reseptor","Neuron perantara","Rangsangan"],b:0,u:"Reseptor mengesan, efektor bertindak."},
- {j:"pilih",t:"Berdasarkan Rajah 1, bahagian neuron bertanda ? menghantar impuls kepada neuron seterusnya. Bahagian itu ialah:",p:["Hujung akson","Salut mielin yang membalut akson","Nukleus di dalam badan sel neuron","Dendrit yang bercabang halus"],b:0,u:"Impuls bergerak satu arah sahaja: dendrit menerima, akson membawa, hujung akson menghantar."},
+ {j:"susun",t:"Susun laluan impuls dalam tindakan terkawal mengikut urutan yang betul.",p:["Reseptor","Saraf deria","Otak","Saraf motor","Efektor"],b:[0,1,2,3,4],u:"Dalam tindakan terkawal, otak yang membuat keputusan sebelum arahan dihantar ke efektor."},
+ {j:"pilih",t:"Otot dan kelenjar yang bertindak balas terhadap arahan saraf dipanggil:",p:["Efektor","Reseptor","Saraf tunjang","Rangsangan"],b:0,u:"Reseptor mengesan, efektor bertindak."},
+ {j:"pilih",t:"Bahagian yang dilindungi oleh turus vertebra dan menyampaikan impuls antara otak dengan badan ialah:",p:["Saraf tunjang","Saraf optik","Koklea","Retina"],b:0,u:"Saraf tunjang bersama otak membentuk sistem saraf pusat."},
  {j:"pilih",t:"Gerak balas tumbuhan terhadap rangsangan cahaya dipanggil:",p:["Fototropisme","Geotropisme","Hidrotropisme","Tigmotropisme"],b:0,u:"Foto bermaksud cahaya, tropisme bermaksud gerak balas berarah."},
  {j:"pilih",t:"Bahagian telinga yang menukar getaran kepada impuls saraf ialah:",p:["Koklea","Gegendang telinga","Salur telinga","Tulang martil"],b:0,u:"Koklea berbentuk lingkaran dan mengandungi sel rambut deria."}],
  bos:{j:"banyak",t:"Pilih SEMUA yang merupakan organ deria manusia.",p:["Mata","Telinga","Hidung","Kulit","Lidah","Peparu","Jantung"],b:[0,1,2,3,4],u:"Peparu dan jantung ialah organ, tetapi ia tidak mengesan rangsangan dari persekitaran."}},
@@ -73,7 +66,7 @@ const ARAS = [
  kadNama:"Tindakan Refleks", kadEm:"\u{26A1}", kadFakta:"Tindakan refleks tidak melalui otak, jadi ia berlaku dalam masa kurang seperlima saat.",
  bosKadNama:"Gerak Balas Nastik", bosKadEm:"\u{1F33F}", bosKadFakta:"Daun semalu menguncup dalam masa satu hingga dua saat selepas disentuh, tanpa mengira arah sentuhan itu.",
  soalan:[
- {j:"pilih",t:"Berdasarkan Rajah 1, mengapakah tindakan luar kawal berlaku lebih pantas daripada tindakan terkawal?",p:["Impuls diproses di saraf tunjang tanpa perlu sampai ke otak","Impuls bergerak melalui salur darah yang lebih laju daripada saraf","Otot mengecut dahulu, kemudian barulah impuls dihantar ke otak","Reseptor menghantar impuls terus kepada efektor tanpa sebarang neuron"],b:0,u:"Laluan yang lebih pendek bermakna masa yang lebih singkat."},
+ {j:"pilih",t:"Berdasarkan Rajah 1, mengapakah tindakan luar kawal berlaku lebih pantas daripada tindakan terkawal?",p:["Impuls diproses di saraf tunjang tanpa perlu sampai ke otak","Impuls bergerak melalui salur darah yang lebih laju daripada saraf","Otot mengecut dahulu, kemudian barulah impuls dihantar ke otak","Reseptor menghantar impuls terus kepada efektor tanpa melalui saraf"],b:0,u:"Laluan yang lebih pendek bermakna masa yang lebih singkat."},
  {j:"susun",t:"Susun mekanisme pendengaran mengikut urutan yang betul.",p:["Bunyi masuk melalui salur telinga","Gegendang telinga bergetar","Tulang telinga tengah menguatkan getaran","Koklea menukar getaran kepada impuls","Saraf auditori membawa impuls ke otak"],b:[0,1,2,3,4],u:"Getaran menjadi impuls hanya apabila sampai di koklea."},
  {j:"pilih",t:"Mengapakah manusia mempunyai dua mata di hadapan kepala?",p:["Supaya medan penglihatan bertindih dan memberi persepsi kedalaman","Supaya dapat melihat ke belakang tanpa perlu memusingkan kepala","Supaya satu mata boleh berehat sementara mata yang satu lagi bekerja","Supaya setiap mata dapat mengesan warna berbeza pada masa yang sama"],b:0,u:"Ini dipanggil penglihatan stereoskopik, biasa pada haiwan pemangsa."},
  {j:"pilih",t:"Apakah fungsi kanta mata?",p:["Memfokuskan cahaya supaya imej jatuh tepat pada retina","Menukarkan cahaya kepada impuls saraf untuk dihantar ke otak","Mengawal saiz pupil mengikut keamatan cahaya yang masuk","Melindungi retina daripada habuk dan jangkitan kuman"],b:0,u:"Kanta berubah bentuk untuk memfokus objek dekat dan jauh."},
@@ -85,7 +78,7 @@ const ARAS = [
 
 {n:3, tempat:"Saraf Tunjang", sk:"1.2 / 1.3 Gerak balas harian",
  kadNama:"Masa Gerak Balas", kadEm:"\u{23F1}", kadFakta:"Masa gerak balas manusia yang biasa ialah kira-kira 0.25 saat, dan ia memanjang apabila penat atau mengantuk.",
- bosKadNama:"Arka Refleks", bosKadEm:"\u{1F504}", bosKadFakta:"Dalam arka refleks, neuron perantara di saraf tunjang menyambung neuron deria terus kepada neuron motor.",
+ bosKadNama:"Arka Refleks", bosKadEm:"\u{1F504}", bosKadFakta:"Dalam arka refleks, impuls dari saraf deria diproses di saraf tunjang dan terus dihantar ke saraf motor.",
  soalan:[
  {j:"pilih",t:"Tangan Farah menyentuh cerek panas dan terus ditarik, tetapi dia hanya rasa sakit sesaat kemudian. Mengapa?",p:["Refleks melalui saraf tunjang berlaku dahulu, isyarat sakit sampai ke otak kemudian","Kulit tangan tiada reseptor sakit, jadi otak hanya meneka rasa sakit selepas itu","Otak sengaja melambatkan rasa sakit supaya Farah tidak panik dan terjatuh","Otot lengan bergerak sendiri tanpa impuls, dan otak hanya diberitahu kemudian"],b:0,u:"Melindungi tisu lebih penting daripada menyedari kesakitan, jadi refleks didahulukan."},
  {j:"nombor",t:"Dalam ujian pembaris jatuh, Aiman menangkap pembaris pada 18 cm dan Bella pada 12 cm. Berapa cm lebih pendek jarak Bella?",b:6,tol:0.5,suf:"cm",u:"18 tolak 12 bersamaan 6 cm. Jarak lebih pendek bermakna gerak balas lebih pantas."},
@@ -95,7 +88,7 @@ const ARAS = [
  {j:"pilih",t:"Anak pokok kacang di tepi tingkap membengkok ke arah tingkap. Apakah yang berlaku?",p:["Pucuk menunjukkan fototropisme positif ke arah cahaya","Pucuk menunjukkan geotropisme positif ke arah tingkap","Angin dari tingkap menolak batang lembut itu sedikit demi sedikit","Pokok itu bergerak ke arah udara yang lebih kaya dengan oksigen"],b:0,u:"Sel pada sisi yang gelap memanjang lebih cepat, jadi batang membengkok ke arah cahaya."},
  {j:"pilih",t:"Sulur pokok kacang panjang melilit pada julur buluh. Gerak balas ini dipanggil:",p:["Tigmotropisme","Fototropisme","Hidrotropisme","Geotropisme"],b:0,u:"Tigmo bermaksud sentuhan."},
  {j:"pilih",t:"Mengapakah orang berumur lewat empat puluhan mula memegang surat khabar lebih jauh untuk membaca?",p:["Kanta mata hilang keanjalan, jadi sukar memfokus objek dekat","Retina menjadi semakin nipis, jadi imej dekat tidak dapat dikesan","Pupil tidak lagi dapat mengecil, jadi terlalu banyak cahaya masuk","Bola mata memanjang dengan usia, jadi imej jatuh di hadapan retina"],b:0,u:"Keadaan ini ialah rabun dekat akibat usia dan dibetulkan dengan kanta cembung."}],
- bos:{j:"susun",t:"Susun tindakan refleks menarik tangan daripada objek panas mengikut urutan yang betul.",p:["Reseptor haba pada kulit mengesan panas","Neuron deria membawa impuls ke saraf tunjang","Neuron perantara dalam saraf tunjang menyambung impuls","Neuron motor membawa impuls ke otot lengan","Otot lengan mengecut dan tangan ditarik"],b:[0,1,2,3,4],u:"Otak tidak terlibat dalam laluan ini, dan itulah sebabnya ia pantas."}},
+ bos:{j:"susun",t:"Susun tindakan refleks menarik tangan daripada objek panas mengikut urutan yang betul.",p:["Reseptor haba pada kulit mengesan panas","Saraf deria membawa impuls ke saraf tunjang","Saraf tunjang menerima impuls dan menghantar arahan","Saraf motor membawa impuls ke otot lengan","Otot lengan mengecut dan tangan ditarik"],b:[0,1,2,3,4],u:"Otak tidak terlibat dalam laluan ini, dan itulah sebabnya ia pantas."}},
 
 {n:4, tempat:"Otak", sk:"1.2 Menganalisis data gerak balas", lampiran:"pembaris",
  kadNama:"Ralat Rawak", kadEm:"\u{1F4CF}", kadFakta:"Ulangan tiga kali ialah amalan minimum dalam kerja amali sekolah, kerana satu bacaan tidak dapat membezakan prestasi sebenar daripada nasib.",
@@ -107,7 +100,7 @@ const ARAS = [
  {j:"nombor",t:"Berapakah beza purata, dalam cm, antara murid yang paling pantas dan yang paling perlahan?",b:14,tol:0.5,suf:"cm",u:"26.0 bagi Chandran tolak 12.0 bagi Bella bersamaan 14.0 cm."},
  {j:"pilih",t:"Pemboleh ubah manakah yang WAJIB dimalarkan supaya perbandingan ini adil?",p:["Jenis pembaris dan kedudukan tangan semasa menangkap","Jarak pembaris jatuh sebelum ditangkap oleh murid","Bilangan jam tidur setiap murid pada malam sebelumnya","Warna baju yang dipakai oleh murid semasa ujian"],b:0,u:"Jarak jatuh ialah pemboleh ubah bergerak balas dan jam tidur ialah pemboleh ubah dimanipulasi. Kedua-duanya memang sepatutnya berubah."},
  {j:"pilih",t:"Mengapakah data Chandran belum cukup untuk membuktikan kurang tidur melambatkan gerak balas?",p:["Hanya seorang murid kurang tidur, jadi sampel terlalu kecil","Purata 26.0 cm masih berada dalam julat masa gerak balas normal","Ujian pembaris jatuh tidak sesuai untuk mengukur kesan kurang tidur","Chandran diuji paling akhir, jadi dia sudah letih menunggu giliran"],b:0,u:"Satu kes menunjukkan corak yang menarik, tetapi ia belum menjadi bukti."},
- {j:"pilih",t:"Seorang pesakit tidak dapat merasa sentuhan pada kakinya, tetapi otot kakinya masih mengecut apabila dirangsang terus. Bahagian manakah yang rosak?",p:["Neuron deria yang membawa impuls dari kulit ke saraf tunjang","Neuron motor yang membawa impuls dari saraf tunjang ke otot","Otot kaki yang sepatutnya mengecut apabila menerima impuls","Reseptor cahaya pada retina yang memproses maklumat sentuhan"],b:0,u:"Efektor masih berfungsi, jadi kerosakan berada pada laluan masuk, bukan laluan keluar."},
+ {j:"pilih",t:"Seorang pesakit tidak dapat merasa sentuhan pada kakinya, tetapi otot kakinya masih mengecut apabila dirangsang terus. Bahagian manakah yang rosak?",p:["Saraf deria yang membawa impuls dari kulit ke saraf tunjang","Saraf motor yang membawa impuls dari saraf tunjang ke otot","Otot kaki yang sepatutnya mengecut apabila menerima impuls","Reseptor cahaya pada retina yang memproses maklumat sentuhan"],b:0,u:"Efektor masih berfungsi, jadi kerosakan berada pada laluan masuk, bukan laluan keluar."},
  {j:"pilih",t:"Pada mata rabun jauh, di manakah imej objek jauh terbentuk?",p:["Di hadapan retina","Tepat pada retina","Di belakang retina","Pada kornea"],b:0,u:"Kanta cekung mencapahkan cahaya sedikit supaya fokus jatuh lebih ke belakang, tepat pada retina."}],
  bos:{j:"banyak",t:"Pilih SEMUA penambahbaikan yang akan menguatkan kesimpulan eksperimen ini.",p:["Tambah bilangan murid dalam setiap kumpulan tidur","Padankan umur murid antara kedua-dua kumpulan","Jalankan semua ujian dalam bilik yang senyap dan sama terang","Ambil hanya bacaan terbaik setiap murid dan buang yang lain","Gunakan pembaris yang lebih panjang supaya jarak nampak lebih besar"],b:[0,1,2],u:"Membuang bacaan yang tidak disukai memburukkan data, dan pembaris lebih panjang tidak mengubah apa-apa yang diukur."}},
 
@@ -158,6 +151,6 @@ module.exports = {
    6:"{n} berjaya mereka cipta penyelesaian yang praktikal untuk membantu rakan yang mengalami masalah deria, lengkap dengan pertimbangan kos dan penerimaan sosial dalam kelas. Pencapaian cemerlang bagi bab ini.",
    tiada:"{n} belum menunjukkan bukti penguasaan yang mencukupi bagi bab Rangsangan dan Gerak Balas. Cadangan: ulang aktiviti hentian pertama dengan bimbingan rakan sebaya."
   },
-  lampiran:{ neuron:R_NEURON, refleks:R_REFLEKS, pembaris:T_PEMBARIS, deria:T_DERIA },
+  lampiran:{ refleks:R_REFLEKS, pembaris:T_PEMBARIS, deria:T_DERIA },
   aras:ARAS
 };

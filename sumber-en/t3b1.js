@@ -14,16 +14,9 @@ const SPI = [
 
 /* ---------- attachments ---------- */
 
-const R_NEURON = {
-  jenis:"aliran", mod:"turun",
-  nod:["Dendrite","Cell body","Axon","?"],
-  kapsyen:"Figure 1 · The direction of an impulse in one neuron.",
-  alt:"Vertical flow diagram: dendrite, cell body, axon, and the last part marked with a question mark"
-};
-
 const R_REFLEKS = {
   jenis:"aliran", mod:"turun",
-  nod:["Skin receptor","Sensory neuron","Spinal cord","Motor neuron","Arm muscle"],
+  nod:["Skin receptor","Sensory nerve","Spinal cord","Motor nerve","Arm muscle"],
   kapsyen:"Figure 1 · The path of the impulse when a hand touches a hot object.",
   alt:"Vertical flow diagram of the path of the impulse from the skin receptor to the arm muscle through the spinal cord, without passing through the brain"
 };
@@ -50,16 +43,16 @@ const T_DERIA =
 
 const ARAS = [
 
-{n:1, tempat:"Receptor", sk:"1.1 / 1.2 The nervous system and sense organs", lampiran:"neuron",
+{n:1, tempat:"Receptor", sk:"1.1 / 1.2 The nervous system and sense organs", lampiran:null,
  kadNama:"Rod Cell", kadEm:"\u{1F441}", kadFakta:"The human retina contains about 120 million rod cells, and they work even in very dim light.",
- bosKadNama:"Neuron", bosKadEm:"\u{1FA7B}", bosKadFakta:"Nerve impulses travel at up to 120 metres per second, which is faster than a car on a highway.",
+ bosKadNama:"Impulse", bosKadEm:"\u{1FA7B}", bosKadFakta:"Nerve impulses travel at up to 120 metres per second, which is faster than a car on a highway.",
  soalan:[
  {j:"pilih",t:"The human nervous system consists of:",p:["The brain, the spinal cord and peripheral nerves","The brain, the heart and the spinal cord only","The spinal cord, skeletal muscles and glands","The brain, sense organs and motor nerves"],b:0,u:"The brain and spinal cord form the central nervous system, and the rest is the peripheral nervous system."},
  {j:"pilih",t:"The light-receiving cells in the retina that work in dim light are:",p:["Rod cells","Cone cells","Taste buds","Smell receptor cells"],b:0,u:"Rod cells are sensitive to dim light but do not detect colour."},
  {j:"pilih",t:"The part of the eye that controls the amount of light entering is the:",p:["Iris","Retina","Cornea","Optic nerve"],b:0,u:"The iris changes the size of the pupil according to the intensity of light."},
- {j:"susun",t:"Arrange the path of the impulse in a voluntary action in the correct order.",p:["Receptor","Sensory neuron","Brain","Motor neuron","Effector"],b:[0,1,2,3,4],u:"In a voluntary action, the brain makes the decision before the instruction is sent to the effector."},
- {j:"pilih",t:"Muscles and glands that respond to nerve instructions are called:",p:["Effectors","Receptors","Relay neurons","Stimuli"],b:0,u:"Receptors detect, effectors act."},
- {j:"pilih",t:"Based on Figure 1, the part of the neuron marked ? passes the impulse to the next neuron. That part is the:",p:["Axon terminal","Myelin sheath wrapped around the axon","Nucleus inside the neuron's cell body","Finely branched dendrites"],b:0,u:"The impulse travels in one direction only: the dendrites receive, the axon carries, the axon terminal passes it on."},
+ {j:"susun",t:"Arrange the path of the impulse in a voluntary action in the correct order.",p:["Receptor","Sensory nerve","Brain","Motor nerve","Effector"],b:[0,1,2,3,4],u:"In a voluntary action, the brain makes the decision before the instruction is sent to the effector."},
+ {j:"pilih",t:"Muscles and glands that respond to nerve instructions are called:",p:["Effectors","Receptors","Spinal cords","Stimuli"],b:0,u:"Receptors detect, effectors act."},
+ {j:"pilih",t:"The part protected by the vertebral column that carries impulses between the brain and the body is the:",p:["Spinal cord","Optic nerve","Cochlea","Retina"],b:0,u:"The spinal cord and the brain form the central nervous system."},
  {j:"pilih",t:"The response of a plant to a light stimulus is called:",p:["Phototropism","Geotropism","Hydrotropism","Thigmotropism"],b:0,u:"Photo means light, tropism means a directional response."},
  {j:"pilih",t:"The part of the ear that changes vibrations into nerve impulses is the:",p:["Cochlea","Eardrum","Ear canal","Hammer bone"],b:0,u:"The cochlea is spiral-shaped and contains sensory hair cells."}],
  bos:{j:"banyak",t:"Choose ALL the human sense organs.",p:["Eyes","Ears","Nose","Skin","Tongue","Lungs","Heart"],b:[0,1,2,3,4],u:"The lungs and the heart are organs, but they do not detect stimuli from the environment."}},
@@ -68,7 +61,7 @@ const ARAS = [
  kadNama:"Reflex Action", kadEm:"\u{26A1}", kadFakta:"A reflex action does not go through the brain, so it takes place in less than a fifth of a second.",
  bosKadNama:"Nastic Response", bosKadEm:"\u{1F33F}", bosKadFakta:"The leaves of the touch-me-not plant fold in one to two seconds after being touched, regardless of the direction of the touch.",
  soalan:[
- {j:"pilih",t:"Based on Figure 1, why does an involuntary action take place faster than a voluntary action?",p:["The impulse is processed in the spinal cord without having to reach the brain","The impulse travels through blood vessels that are faster than nerves","The muscle contracts first, and only then is the impulse sent to the brain","The receptor sends the impulse straight to the effector with no neuron at all"],b:0,u:"A shorter path means a shorter time."},
+ {j:"pilih",t:"Based on Figure 1, why does an involuntary action take place faster than a voluntary action?",p:["The impulse is processed in the spinal cord without having to reach the brain","The impulse travels through blood vessels that are faster than nerves","The muscle contracts first, and only then is the impulse sent to the brain","The receptor sends the impulse straight to the effector without passing through any nerve"],b:0,u:"A shorter path means a shorter time."},
  {j:"susun",t:"Arrange the mechanism of hearing in the correct order.",p:["Sound enters through the ear canal","The eardrum vibrates","The middle ear bones amplify the vibrations","The cochlea changes the vibrations into impulses","The auditory nerve carries the impulses to the brain"],b:[0,1,2,3,4],u:"Vibrations become impulses only when they reach the cochlea."},
  {j:"pilih",t:"Why do humans have two eyes at the front of the head?",p:["So that the fields of view overlap and give depth perception","So that they can see backwards without turning the head","So that one eye can rest while the other works","So that each eye can detect different colours at the same time"],b:0,u:"This is called stereoscopic vision, common in predatory animals."},
  {j:"pilih",t:"What is the function of the lens of the eye?",p:["To focus light so that the image falls exactly on the retina","To change light into nerve impulses to send to the brain","To control the size of the pupil according to the intensity of light","To protect the retina from dust and germs"],b:0,u:"The lens changes shape to focus on near and far objects."},
@@ -80,7 +73,7 @@ const ARAS = [
 
 {n:3, tempat:"Spinal Cord", sk:"1.2 / 1.3 Everyday responses",
  kadNama:"Reaction Time", kadEm:"\u{23F1}", kadFakta:"A normal human reaction time is about 0.25 seconds, and it gets longer when tired or sleepy.",
- bosKadNama:"Reflex Arc", bosKadEm:"\u{1F504}", bosKadFakta:"In a reflex arc, a relay neuron in the spinal cord connects the sensory neuron straight to the motor neuron.",
+ bosKadNama:"Reflex Arc", bosKadEm:"\u{1F504}", bosKadFakta:"In a reflex arc, the impulse from the sensory nerve is processed in the spinal cord and sent straight to the motor nerve.",
  soalan:[
  {j:"pilih",t:"Farah's hand touches a hot kettle and is pulled away at once, but she only feels the pain a moment later. Why?",p:["The spinal cord reflex happens first; pain reaches the brain later","The skin of the hand has no pain receptors, so the brain only guesses the pain afterwards","The brain deliberately delays the pain so that Farah does not panic and fall","The arm muscle moves by itself with no impulse, and the brain is only told later"],b:0,u:"Protecting the tissue is more important than being aware of the pain, so the reflex comes first."},
  {j:"nombor",t:"In the ruler drop test, Aiman catches the ruler at 18 cm and Bella at 12 cm. How many cm shorter is Bella's distance?",b:6,tol:0.5,suf:"cm",u:"18 minus 12 equals 6 cm. A shorter distance means a faster response."},
@@ -90,7 +83,7 @@ const ARAS = [
  {j:"pilih",t:"A bean seedling beside a window bends towards the window. What is happening?",p:["The shoot shows positive phototropism towards the light","The shoot shows positive geotropism towards the window","Wind from the window gradually pushes the soft stem","The plant is moving towards air that is richer in oxygen"],b:0,u:"Cells on the dark side elongate faster, so the stem bends towards the light."},
  {j:"pilih",t:"The tendrils of a long bean plant coil around a bamboo pole. This response is called:",p:["Thigmotropism","Phototropism","Hydrotropism","Geotropism"],b:0,u:"Thigmo means touch."},
  {j:"pilih",t:"Why do people in their late forties start to hold a newspaper farther away to read?",p:["The lens loses elasticity, so near focus is difficult","The retina becomes thinner, so near images cannot be detected","The pupil can no longer narrow, so too much light enters","The eyeball lengthens with age, so the image falls in front of the retina"],b:0,u:"This condition is age-related long-sightedness and is corrected with a convex lens."}],
- bos:{j:"susun",t:"Arrange the reflex action of pulling a hand away from a hot object in the correct order.",p:["A heat receptor in the skin detects the heat","A sensory neuron carries the impulse to the spinal cord","A relay neuron in the spinal cord connects the impulse","A motor neuron carries the impulse to the arm muscle","The arm muscle contracts and the hand is pulled away"],b:[0,1,2,3,4],u:"The brain is not involved in this path, and that is why it is fast."}},
+ bos:{j:"susun",t:"Arrange the reflex action of pulling a hand away from a hot object in the correct order.",p:["A heat receptor in the skin detects the heat","A sensory nerve carries the impulse to the spinal cord","The spinal cord receives the impulse and sends out an instruction","A motor nerve carries the impulse to the arm muscle","The arm muscle contracts and the hand is pulled away"],b:[0,1,2,3,4],u:"The brain is not involved in this path, and that is why it is fast."}},
 
 {n:4, tempat:"Brain", sk:"1.2 Analysing response data", lampiran:"pembaris",
  kadNama:"Random Error", kadEm:"\u{1F4CF}", kadFakta:"Three repeats is the minimum practice in school practical work, because one reading cannot tell real performance apart from luck.",
@@ -102,7 +95,7 @@ const ARAS = [
  {j:"nombor",t:"What is the difference in averages, in cm, between the fastest and the slowest student?",b:14,tol:0.5,suf:"cm",u:"26.0 for Chandran minus 12.0 for Bella equals 14.0 cm."},
  {j:"pilih",t:"Which variable MUST be kept constant to make this comparison fair?",p:["The type of ruler and the position of the hand when catching","The distance the ruler falls before the student catches it","The number of hours each student slept the night before","The colour of the shirt the student wears during the test"],b:0,u:"The falling distance is the responding variable and the hours of sleep is the manipulated variable. Both are meant to change."},
  {j:"pilih",t:"Why is Chandran's data not enough to prove that lack of sleep slows down response?",p:["Only one student slept little, so the sample is too small","The average of 26.0 cm is still within the normal range of reaction time","The ruler drop test is not suitable for measuring the effect of lack of sleep","Chandran was tested last, so he was already tired of waiting his turn"],b:0,u:"One case shows an interesting pattern, but it is not yet proof."},
- {j:"pilih",t:"A patient cannot feel touch on his foot, but his foot muscles still contract when stimulated directly. Which part is damaged?",p:["The sensory neuron carrying impulses from the skin to the spinal cord","The motor neuron carrying impulses from the spinal cord to the muscle","The foot muscle that should contract when it receives an impulse","The light receptors in the retina that process touch information"],b:0,u:"The effector still works, so the damage is on the incoming path, not the outgoing path."},
+ {j:"pilih",t:"A patient cannot feel touch on his foot, but his foot muscles still contract when stimulated directly. Which part is damaged?",p:["The sensory nerve carrying impulses from the skin to the spinal cord","The motor nerve carrying impulses from the spinal cord to the muscle","The foot muscle that should contract when it receives an impulse","The light receptors in the retina that process touch information"],b:0,u:"The effector still works, so the damage is on the incoming path, not the outgoing path."},
  {j:"pilih",t:"In a short-sighted eye, where does the image of a distant object form?",p:["In front of the retina","Exactly on the retina","Behind the retina","On the cornea"],b:0,u:"A concave lens spreads the light a little so that the focus falls farther back, exactly on the retina."}],
  bos:{j:"banyak",t:"Choose ALL the improvements that would strengthen the conclusion of this experiment.",p:["Add more students to each sleep group","Match the ages of the students between the two groups","Run all the tests in a quiet, equally bright room","Take only the best reading of each student and discard the others","Use a longer ruler so the distances look bigger"],b:[0,1,2],u:"Discarding readings you do not like makes the data worse, and a longer ruler changes nothing that is measured."}},
 
@@ -153,6 +146,6 @@ module.exports = {
    6:"{n} successfully created a practical solution to help a friend with a sensory problem, complete with consideration of cost and social acceptance in the class. Excellent achievement for this chapter.",
    tiada:"{n} has not yet shown enough evidence of mastery for the chapter Stimulus and Response. Suggestion: repeat the first stop activities with guidance from a peer."
   },
-  lampiran:{ neuron:R_NEURON, refleks:R_REFLEKS, pembaris:T_PEMBARIS, deria:T_DERIA },
+  lampiran:{ refleks:R_REFLEKS, pembaris:T_PEMBARIS, deria:T_DERIA },
   aras:ARAS
 };

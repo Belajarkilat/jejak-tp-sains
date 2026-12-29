@@ -39,8 +39,7 @@ window.BANK["t3b1"] =
   "tiada": "{n} belum menunjukkan bukti penguasaan yang mencukupi bagi bab Rangsangan dan Gerak Balas. Cadangan: ulang aktiviti hentian pertama dengan bimbingan rakan sebaya."
  },
  "lampiran": {
-  "neuron": "<figure class=\"figure\"><svg viewBox=\"0 0 260 210\" role=\"img\" aria-label=\"Rajah aliran menegak: dendrit, badan sel, akson, dan bahagian terakhir bertanda soal\"><rect x=\"6\" y=\"4\" width=\"248\" height=\"34\" rx=\"8\" fill=\"var(--surface2)\" stroke=\"var(--line2)\" stroke-width=\"1.5\"></rect><text x=\"130\" y=\"25.3\" font-family=\"DM Mono,monospace\" font-size=\"12\" fill=\"var(--ink2)\" text-anchor=\"middle\">Dendrit</text><line x1=\"130\" y1=\"41\" x2=\"130\" y2=\"56\" stroke=\"var(--vena)\" stroke-width=\"2\"></line><path d=\"M130 56 L125.2 46 L134.8 46 z\" fill=\"var(--vena)\"></path><rect x=\"6\" y=\"60\" width=\"248\" height=\"34\" rx=\"8\" fill=\"var(--surface2)\" stroke=\"var(--line2)\" stroke-width=\"1.5\"></rect><text x=\"130\" y=\"81.3\" font-family=\"DM Mono,monospace\" font-size=\"12\" fill=\"var(--ink2)\" text-anchor=\"middle\">Badan sel</text><line x1=\"130\" y1=\"97\" x2=\"130\" y2=\"112\" stroke=\"var(--vena)\" stroke-width=\"2\"></line><path d=\"M130 112 L125.2 102 L134.8 102 z\" fill=\"var(--vena)\"></path><rect x=\"6\" y=\"116\" width=\"248\" height=\"34\" rx=\"8\" fill=\"var(--surface2)\" stroke=\"var(--line2)\" stroke-width=\"1.5\"></rect><text x=\"130\" y=\"137.3\" font-family=\"DM Mono,monospace\" font-size=\"12\" fill=\"var(--ink2)\" text-anchor=\"middle\">Akson</text><line x1=\"130\" y1=\"153\" x2=\"130\" y2=\"168\" stroke=\"var(--vena)\" stroke-width=\"2\"></line><path d=\"M130 168 L125.2 158 L134.8 158 z\" fill=\"var(--vena)\"></path><rect x=\"6\" y=\"172\" width=\"248\" height=\"34\" rx=\"8\" fill=\"var(--surface2)\" stroke=\"var(--line2)\" stroke-width=\"1.5\"></rect><text x=\"130\" y=\"193.3\" font-family=\"DM Mono,monospace\" font-size=\"12\" fill=\"var(--ink2)\" text-anchor=\"middle\">?</text></svg><figcaption>Rajah 1 · Arah perjalanan impuls dalam satu neuron.</figcaption></figure>",
-  "refleks": "<figure class=\"figure\"><svg viewBox=\"0 0 260 266\" role=\"img\" aria-label=\"Rajah aliran menegak laluan impuls dari reseptor kulit ke otot lengan melalui saraf tunjang, tanpa melalui otak\"><rect x=\"6\" y=\"4\" width=\"248\" height=\"34\" rx=\"8\" fill=\"var(--surface2)\" stroke=\"var(--line2)\" stroke-width=\"1.5\"></rect><text x=\"130\" y=\"25.3\" font-family=\"DM Mono,monospace\" font-size=\"12\" fill=\"var(--ink2)\" text-anchor=\"middle\">Reseptor kulit</text><line x1=\"130\" y1=\"41\" x2=\"130\" y2=\"56\" stroke=\"var(--vena)\" stroke-width=\"2\"></line><path d=\"M130 56 L125.2 46 L134.8 46 z\" fill=\"var(--vena)\"></path><rect x=\"6\" y=\"60\" width=\"248\" height=\"34\" rx=\"8\" fill=\"var(--surface2)\" stroke=\"var(--line2)\" stroke-width=\"1.5\"></rect><text x=\"130\" y=\"81.3\" font-family=\"DM Mono,monospace\" font-size=\"12\" fill=\"var(--ink2)\" text-anchor=\"middle\">Neuron deria</text><line x1=\"130\" y1=\"97\" x2=\"130\" y2=\"112\" stroke=\"var(--vena)\" stroke-width=\"2\"></line><path d=\"M130 112 L125.2 102 L134.8 102 z\" fill=\"var(--vena)\"></path><rect x=\"6\" y=\"116\" width=\"248\" height=\"34\" rx=\"8\" fill=\"var(--surface2)\" stroke=\"var(--line2)\" stroke-width=\"1.5\"></rect><text x=\"130\" y=\"137.3\" font-family=\"DM Mono,monospace\" font-size=\"12\" fill=\"var(--ink2)\" text-anchor=\"middle\">Saraf tunjang</text><line x1=\"130\" y1=\"153\" x2=\"130\" y2=\"168\" stroke=\"var(--vena)\" stroke-width=\"2\"></line><path d=\"M130 168 L125.2 158 L134.8 158 z\" fill=\"var(--vena)\"></path><rect x=\"6\" y=\"172\" width=\"248\" height=\"34\" rx=\"8\" fill=\"var(--surface2)\" stroke=\"var(--line2)\" stroke-width=\"1.5\"></rect><text x=\"130\" y=\"193.3\" font-family=\"DM Mono,monospace\" font-size=\"12\" fill=\"var(--ink2)\" text-anchor=\"middle\">Neuron motor</text><line x1=\"130\" y1=\"209\" x2=\"130\" y2=\"224\" stroke=\"var(--vena)\" stroke-width=\"2\"></line><path d=\"M130 224 L125.2 214 L134.8 214 z\" fill=\"var(--vena)\"></path><rect x=\"6\" y=\"228\" width=\"248\" height=\"34\" rx=\"8\" fill=\"var(--surface2)\" stroke=\"var(--line2)\" stroke-width=\"1.5\"></rect><text x=\"130\" y=\"249.3\" font-family=\"DM Mono,monospace\" font-size=\"12\" fill=\"var(--ink2)\" text-anchor=\"middle\">Otot lengan</text></svg><figcaption>Rajah 1 · Laluan impuls apabila tangan menyentuh objek panas.</figcaption></figure>",
+  "refleks": "<figure class=\"figure\"><svg viewBox=\"0 0 260 266\" role=\"img\" aria-label=\"Rajah aliran menegak laluan impuls dari reseptor kulit ke otot lengan melalui saraf tunjang, tanpa melalui otak\"><rect x=\"6\" y=\"4\" width=\"248\" height=\"34\" rx=\"8\" fill=\"var(--surface2)\" stroke=\"var(--line2)\" stroke-width=\"1.5\"></rect><text x=\"130\" y=\"25.3\" font-family=\"DM Mono,monospace\" font-size=\"12\" fill=\"var(--ink2)\" text-anchor=\"middle\">Reseptor kulit</text><line x1=\"130\" y1=\"41\" x2=\"130\" y2=\"56\" stroke=\"var(--vena)\" stroke-width=\"2\"></line><path d=\"M130 56 L125.2 46 L134.8 46 z\" fill=\"var(--vena)\"></path><rect x=\"6\" y=\"60\" width=\"248\" height=\"34\" rx=\"8\" fill=\"var(--surface2)\" stroke=\"var(--line2)\" stroke-width=\"1.5\"></rect><text x=\"130\" y=\"81.3\" font-family=\"DM Mono,monospace\" font-size=\"12\" fill=\"var(--ink2)\" text-anchor=\"middle\">Saraf deria</text><line x1=\"130\" y1=\"97\" x2=\"130\" y2=\"112\" stroke=\"var(--vena)\" stroke-width=\"2\"></line><path d=\"M130 112 L125.2 102 L134.8 102 z\" fill=\"var(--vena)\"></path><rect x=\"6\" y=\"116\" width=\"248\" height=\"34\" rx=\"8\" fill=\"var(--surface2)\" stroke=\"var(--line2)\" stroke-width=\"1.5\"></rect><text x=\"130\" y=\"137.3\" font-family=\"DM Mono,monospace\" font-size=\"12\" fill=\"var(--ink2)\" text-anchor=\"middle\">Saraf tunjang</text><line x1=\"130\" y1=\"153\" x2=\"130\" y2=\"168\" stroke=\"var(--vena)\" stroke-width=\"2\"></line><path d=\"M130 168 L125.2 158 L134.8 158 z\" fill=\"var(--vena)\"></path><rect x=\"6\" y=\"172\" width=\"248\" height=\"34\" rx=\"8\" fill=\"var(--surface2)\" stroke=\"var(--line2)\" stroke-width=\"1.5\"></rect><text x=\"130\" y=\"193.3\" font-family=\"DM Mono,monospace\" font-size=\"12\" fill=\"var(--ink2)\" text-anchor=\"middle\">Saraf motor</text><line x1=\"130\" y1=\"209\" x2=\"130\" y2=\"224\" stroke=\"var(--vena)\" stroke-width=\"2\"></line><path d=\"M130 224 L125.2 214 L134.8 214 z\" fill=\"var(--vena)\"></path><rect x=\"6\" y=\"228\" width=\"248\" height=\"34\" rx=\"8\" fill=\"var(--surface2)\" stroke=\"var(--line2)\" stroke-width=\"1.5\"></rect><text x=\"130\" y=\"249.3\" font-family=\"DM Mono,monospace\" font-size=\"12\" fill=\"var(--ink2)\" text-anchor=\"middle\">Otot lengan</text></svg><figcaption>Rajah 1 · Laluan impuls apabila tangan menyentuh objek panas.</figcaption></figure>",
   "pembaris": "<div class=\"scrollx\"><table class=\"datatable\"><thead><tr><th>Murid</th><th class=\"n\">Cubaan 1 (cm)</th><th class=\"n\">Cubaan 2 (cm)</th><th class=\"n\">Cubaan 3 (cm)</th><th class=\"n\">Purata (cm)</th><th>Catatan</th></tr></thead><tbody><tr><td>Aiman</td><td class=\"n\">19</td><td class=\"n\">17</td><td class=\"n\">18</td><td class=\"n\">18.0</td><td>Tidur 8 jam</td></tr><tr><td>Bella</td><td class=\"n\">13</td><td class=\"n\">12</td><td class=\"n\">11</td><td class=\"n\">12.0</td><td>Tidur 8 jam</td></tr><tr><td>Chandran</td><td class=\"n\">25</td><td class=\"n\">27</td><td class=\"n\">26</td><td class=\"n\">26.0</td><td>Tidur 4 jam</td></tr><tr><td>Damia</td><td class=\"n\">12</td><td class=\"n\">20</td><td class=\"n\">13</td><td class=\"n\">15.0</td><td>Tidur 8 jam, bunyi bising semasa cubaan 2</td></tr></tbody></table></div><p class=\"qnote\">Ujian pembaris jatuh. Jarak pembaris jatuh sebelum ditangkap diukur. Jarak lebih pendek bermakna gerak balas lebih pantas.</p>",
   "deria": "<div class=\"scrollx\"><table class=\"datatable\"><thead><tr><th>Individu</th><th>Aduan</th><th class=\"n\">Ujian penglihatan</th><th class=\"n\">Ujian pendengaran</th></tr></thead><tbody><tr><td>Puan Salmah, 62</td><td>Perlu menjauhkan surat khabar untuk membaca</td><td class=\"n\">Kanta +2.00 D</td><td class=\"n\">Normal</td></tr><tr><td>Rajesh, 15</td><td>Papan putih kabur dari barisan belakang</td><td class=\"n\">Kanta &minus;1.50 D</td><td class=\"n\">Normal</td></tr><tr><td>Mei Yin, 17</td><td>Tidak dengar bunyi bernada tinggi</td><td class=\"n\">Normal</td><td class=\"n\">Kehilangan 45 dB</td></tr></tbody></table></div><p class=\"qnote\">Kanta bernilai positif ialah kanta cembung. Kanta bernilai negatif ialah kanta cekung. Kehilangan pendengaran melebihi 40 dB dikira sederhana.</p>"
  },
@@ -49,11 +48,11 @@ window.BANK["t3b1"] =
    "n": 1,
    "tempat": "Reseptor",
    "sk": "1.1 / 1.2 Sistem saraf dan organ deria",
-   "lampiran": "neuron",
+   "lampiran": null,
    "kadNama": "Sel Rod",
    "kadEm": "👁",
    "kadFakta": "Retina manusia mengandungi kira-kira 120 juta sel rod, dan ia berfungsi walaupun dalam cahaya yang hampir gelap.",
-   "bosKadNama": "Neuron",
+   "bosKadNama": "Impuls",
    "bosKadEm": "🩻",
    "bosKadFakta": "Impuls saraf bergerak sehingga 120 meter sesaat, iaitu lebih laju daripada kereta di lebuh raya.",
    "soalan": [
@@ -98,9 +97,9 @@ window.BANK["t3b1"] =
      "t": "Susun laluan impuls dalam tindakan terkawal mengikut urutan yang betul.",
      "p": [
       "Reseptor",
-      "Neuron deria",
+      "Saraf deria",
       "Otak",
-      "Neuron motor",
+      "Saraf motor",
       "Efektor"
      ],
      "b": [
@@ -117,7 +116,7 @@ window.BANK["t3b1"] =
      "t": "Otot dan kelenjar yang bertindak balas terhadap arahan saraf dipanggil:",
      "p": [
       "Reseptor",
-      "Neuron perantara",
+      "Saraf tunjang",
       "Rangsangan",
       "Efektor"
      ],
@@ -126,15 +125,15 @@ window.BANK["t3b1"] =
     },
     {
      "j": "pilih",
-     "t": "Berdasarkan Rajah 1, bahagian neuron bertanda ? menghantar impuls kepada neuron seterusnya. Bahagian itu ialah:",
+     "t": "Bahagian yang dilindungi oleh turus vertebra dan menyampaikan impuls antara otak dengan badan ialah:",
      "p": [
-      "Hujung akson",
-      "Salut mielin yang membalut akson",
-      "Nukleus di dalam badan sel neuron",
-      "Dendrit yang bercabang halus"
+      "Saraf tunjang",
+      "Saraf optik",
+      "Koklea",
+      "Retina"
      ],
      "b": 0,
-     "u": "Impuls bergerak satu arah sahaja: dendrit menerima, akson membawa, hujung akson menghantar."
+     "u": "Saraf tunjang bersama otak membentuk sistem saraf pusat."
     },
     {
      "j": "pilih",
@@ -201,7 +200,7 @@ window.BANK["t3b1"] =
      "p": [
       "Impuls bergerak melalui salur darah yang lebih laju daripada saraf",
       "Otot mengecut dahulu, kemudian barulah impuls dihantar ke otak",
-      "Reseptor menghantar impuls terus kepada efektor tanpa sebarang neuron",
+      "Reseptor menghantar impuls terus kepada efektor tanpa melalui saraf",
       "Impuls diproses di saraf tunjang tanpa perlu sampai ke otak"
      ],
      "b": 3,
@@ -322,7 +321,7 @@ window.BANK["t3b1"] =
    "kadFakta": "Masa gerak balas manusia yang biasa ialah kira-kira 0.25 saat, dan ia memanjang apabila penat atau mengantuk.",
    "bosKadNama": "Arka Refleks",
    "bosKadEm": "🔄",
-   "bosKadFakta": "Dalam arka refleks, neuron perantara di saraf tunjang menyambung neuron deria terus kepada neuron motor.",
+   "bosKadFakta": "Dalam arka refleks, impuls dari saraf deria diproses di saraf tunjang dan terus dihantar ke saraf motor.",
    "soalan": [
     {
      "j": "pilih",
@@ -422,9 +421,9 @@ window.BANK["t3b1"] =
     "t": "Susun tindakan refleks menarik tangan daripada objek panas mengikut urutan yang betul.",
     "p": [
      "Reseptor haba pada kulit mengesan panas",
-     "Neuron deria membawa impuls ke saraf tunjang",
-     "Neuron perantara dalam saraf tunjang menyambung impuls",
-     "Neuron motor membawa impuls ke otot lengan",
+     "Saraf deria membawa impuls ke saraf tunjang",
+     "Saraf tunjang menerima impuls dan menghantar arahan",
+     "Saraf motor membawa impuls ke otot lengan",
      "Otot lengan mengecut dan tangan ditarik"
     ],
     "b": [
@@ -526,9 +525,9 @@ window.BANK["t3b1"] =
      "j": "pilih",
      "t": "Seorang pesakit tidak dapat merasa sentuhan pada kakinya, tetapi otot kakinya masih mengecut apabila dirangsang terus. Bahagian manakah yang rosak?",
      "p": [
-      "Neuron motor yang membawa impuls dari saraf tunjang ke otot",
+      "Saraf motor yang membawa impuls dari saraf tunjang ke otot",
       "Otot kaki yang sepatutnya mengecut apabila menerima impuls",
-      "Neuron deria yang membawa impuls dari kulit ke saraf tunjang",
+      "Saraf deria yang membawa impuls dari kulit ke saraf tunjang",
       "Reseptor cahaya pada retina yang memproses maklumat sentuhan"
      ],
      "b": 2,
